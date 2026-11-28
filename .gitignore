@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Runtime Data & Binary Database Artifacts
+data/
+backend/data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.jsonl
+bun.lock*

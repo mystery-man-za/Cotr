@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "module": "ESNext",
+    "types": ["vite/client", "node"],
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@/*": ["./src/*", "./backend/src/*"],
+      "@core/*": ["./backend/src/core/*"],
+      "@features/*": ["./backend/src/features/*"],
+      "@services/*": ["./backend/src/services/*"],
+      "@controllers/*": ["./backend/src/controllers/*"],
+      "@routes/*": ["./backend/src/routes/*"],
+      "@middleware/*": ["./backend/src/middleware/*"],
+      "@integrations/*": ["./backend/src/integrations/*"],
+      "@gateway/*": ["./backend/src/gateway/*"]
+    },
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  },
+  "include": [
+    "src",
+    "backend/src",
+    "server.ts",
+    "vite.config.ts"
+  ]
+}
